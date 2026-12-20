@@ -95,12 +95,19 @@ nav.menu a.nav-cta:hover{background:var(--green2)}
 .price-chip span{display:block;font-size:13px;color:#D9F5E4}
 
 /* ---------- clients strip ---------- */
-.strip{background:var(--white);padding:44px 0;border-bottom:1px solid var(--line)}
-.strip .wrap{display:flex;align-items:center;gap:40px;flex-wrap:wrap}
-.strip p{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#9DB0C0;white-space:nowrap}
-.strip ul{display:flex;gap:44px;flex-wrap:wrap;list-style:none}
-.strip li{font-family:'Sora',sans-serif;font-weight:700;font-size:18px;color:#7E93A6;transition:color .2s}
-.strip li:hover{color:var(--navy)}
+.strip{background:var(--white);padding:48px 0;border-bottom:1px solid var(--line);overflow:hidden}
+.strip .wrap{display:flex;align-items:center;gap:40px}
+.strip>p,.strip .wrap>p{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#9DB0C0;white-space:nowrap}
+.logo-viewport{overflow:hidden;flex:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.logo-track{display:flex;gap:28px;width:max-content;animation:logo-scroll 28s linear infinite}
+.logo-viewport:hover .logo-track{animation-play-state:paused}
+@keyframes logo-scroll{to{transform:translateX(calc(-50% - 14px))}}
+.logo-card{display:flex;align-items:center;gap:16px;min-width:230px;height:104px;padding:16px 22px;border:1px solid var(--line);border-radius:20px;background:#fff}
+.logo-card img{width:72px;height:72px;object-fit:contain;flex:none}
+.logo-card img.wide{width:110px}
+.logo-card b{font-family:'Sora',sans-serif;font-size:17px;color:var(--navy);line-height:1.2}
+.logo-card span{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;font-weight:600;color:#7E93A6;margin-top:4px}
+@media(prefers-reduced-motion:reduce){.logo-track{animation:none}}
 
 /* ---------- problem ---------- */
 .problem{background:var(--paper)}
@@ -178,7 +185,20 @@ nav.menu a.nav-cta:hover{background:var(--green2)}
 <!-- CLIENTS -->
 <div class="strip"><div class="wrap">
   <p>Negócios que já<br>organizamos</p>
-  <ul><li>Bistrô da Teca</li><li>Encenar</li><li>Isaías Leão</li><li>Pure Haven Clean</li><li>AFISCONT</li><li>Sítio Nicodemos</li></ul>
+  <div class="logo-viewport" aria-label="Carrossel de clientes da Ubá"><div class="logo-track">
+      <div class="logo-card"><img src="img/logos/bistro-da-teca.png" alt="Logo Bistrô da Teca"><b>Bistrô da Teca<span>Loja e temporada</span></b></div>
+      <div class="logo-card"><img src="img/logos/encenar.png" alt="Logo Encenar Centro de Artes"><b>Encenar<span>Centro de Artes</span></b></div>
+      <div class="logo-card"><img src="img/logos/isaias-leao.webp" alt="Logo Isaías Leão"><b>Isaías Leão<span>Personal trainer</span></b></div>
+      <div class="logo-card"><img class="wide" src="img/logos/afiscont.png" alt="Logo AFISCONT"><b>AFISCONT<span>Contabilidade</span></b></div>
+      <div class="logo-card"><b>Pure Haven Clean<span>Limpeza profissional</span></b></div>
+      <div class="logo-card"><b>Sítio Nicodemos<span>Turismo e eventos</span></b></div>
+      <div class="logo-card"><img src="img/logos/bistro-da-teca.png" alt="Logo Bistrô da Teca"><b>Bistrô da Teca<span>Loja e temporada</span></b></div>
+      <div class="logo-card"><img src="img/logos/encenar.png" alt="Logo Encenar Centro de Artes"><b>Encenar<span>Centro de Artes</span></b></div>
+      <div class="logo-card"><img src="img/logos/isaias-leao.webp" alt="Logo Isaías Leão"><b>Isaías Leão<span>Personal trainer</span></b></div>
+      <div class="logo-card"><img class="wide" src="img/logos/afiscont.png" alt="Logo AFISCONT"><b>AFISCONT<span>Contabilidade</span></b></div>
+      <div class="logo-card"><b>Pure Haven Clean<span>Limpeza profissional</span></b></div>
+      <div class="logo-card"><b>Sítio Nicodemos<span>Turismo e eventos</span></b></div>
+  </div></div>
 </div></div>
 
 <!-- PROBLEM -->
